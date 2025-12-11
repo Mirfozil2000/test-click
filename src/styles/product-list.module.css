@@ -1,0 +1,51 @@
+.heading {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  gap: 26px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+
+.loadingContainer {
+  height: 340px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spinner {
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 4px solid #e0e0e0;
+  border-top-color: #007aff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loadingText {
+  margin-top: 1rem;
+  color: #8a8a8a;
+  text-align: center;
+}
+
+.errorContainer {
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: #ffeef0;
+  border: 1px solid #ffccd0;
+  text-align: center;
+}
+
+.errorText {
+  color: #d70015;
+  font-weight: 600;
+}

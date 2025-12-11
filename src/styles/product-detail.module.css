@@ -1,0 +1,162 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(6px);
+  z-index: 40;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.2rem;
+}
+
+.content {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 30px 45px rgba(0,0,0,0.15);
+  max-width: 720px;
+  width: 100%;
+  max-height: 88vh;
+  padding: 2rem;
+  display: grid;
+  gap: 2rem;
+  overflow-y: auto;
+}
+
+@media (min-width: 780px) {
+  .content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+  transition: 0.25s;
+}
+
+.closeButton:hover {
+  background: #f5f5f7;
+}
+
+.imageSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageBg {
+  background: #f5f5f7;
+  border-radius: 16px;
+  padding: 2.2rem;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+}
+
+.detailsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.category {
+  color: #8a8a8a;
+  font-size: 0.9rem;
+}
+
+.title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #111;
+}
+
+.description {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.starFilled {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: #f7d441;
+}
+
+.starEmpty {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: #ddd;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.priceTag {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #007aff;
+}
+
+.addButton {
+  background: #007aff;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.addButton:hover {
+  background: #0062cc;
+}
+
+.cancelButton {
+  background: #fafafa;
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  padding: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.cancelButton:hover {
+  background: #f0f0f0;
+}
